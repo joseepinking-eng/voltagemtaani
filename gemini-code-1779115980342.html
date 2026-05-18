@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voltagemtaani | Certified Electrician On Wheels</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            800: '#1e40af',
+                            900: '#1e3a8a',
+                            950: '#172554',
+                        },
+                        amber: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="font-sans bg-gray-50 text-slate-800 antialiased">
+
+    <div class="bg-amber-500 text-navy-950 font-bold py-2 px-4 text-center text-sm md:text-base flex justify-center items-center gap-2 sticky top-0 z-50 shadow-sm">
+        <i class="fa-solid fa-truck-fast animate-pulse"></i>
+        <span>Emergency Electrical Breakdown? Call Tech on Wheels:</span>
+        <a href="tel:+254769895701" class="underline hover:text-black transition">+254 769 895 701</a>
+    </div>
+
+    <header class="bg-navy-900 text-white shadow-md relative">
+        <div class="container mx-auto max-w-7xl px-4 h-20 flex justify-between items-center">
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 bg-amber-500 rounded-lg flex items-center justify-center text-navy-950 shadow-md group-hover:scale-105 transition">
+                    <i class="fa-solid fa-bolt text-xl"></i>
+                </div>
+                <div>
+                    <span class="text-xl font-extrabold tracking-tight block">Voltagemtaani</span>
+                    <span class="text-xs text-amber-400 font-medium block uppercase tracking-widest -mt-1">Electrician on Wheels</span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-8 font-medium">
+                <a href="#hero" class="hover:text-amber-400 transition">Home</a>
+                <a href="#services" class="hover:text-amber-400 transition">Services</a>
+                <a href="#credentials" class="hover:text-amber-400 transition">Credentials</a>
+                <a href="#booking" class="hover:text-amber-400 transition">Book Job</a>
+            </nav>
+
+            <div class="hidden md:flex items-center gap-4">
+                <a href="https://wa.me/254769895701?text=Hi%20Voltagemtaani,%20I%20need%20an%20electrician%20on%20wheels%20urgently.%20Please%20respond." target="_blank" class="text-emerald-400 hover:text-emerald-300 text-2xl transition" title="Chat on WhatsApp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+                <a href="tel:+254769895701" class="bg-amber-500 hover:bg-amber-600 text-navy-950 font-bold px-5 py-2.5 rounded-lg flex items-center gap-2 transition shadow-md text-sm">
+                    <i class="fa-solid fa-phone"></i> Call 0769895701
+                </a>
+            </div>
+
+            <button id="menu-btn" class="md:hidden text-2xl focus:outline-none text-white hover:text-amber-400 transition" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-navy-950 border-t border-navy-800 absolute w-full left-0 transition-all duration-300 shadow-xl z-40">
+            <div class="px-6 py-6 flex flex-col gap-4 font-semibold">
+                <a href="#hero" class="mobile-link py-2 border-b border-navy-800 hover:text-amber-400">Home</a>
+                <a href="#services" class="mobile-link py-2 border-b border-navy-800 hover:text-amber-400">Services</a>
+                <a href="#credentials" class="mobile-link py-2 border-b border-navy-800 hover:text-amber-400">Credentials & History</a>
+                <a href="#booking" class="mobile-link py-2 border-b border-navy-800 hover:text-amber-400">Book Job</a>
+                <div class="flex flex-col gap-3 mt-4">
+                    <a href="tel:+254769895701" class="bg-amber-500 text-navy-950 text-center font-bold py-3 rounded-lg flex items-center justify-center gap-2 shadow-md">
+                        <i class="fa-solid fa-phone"></i> Call Technician Now
+                    </a>
+                    <a href="https://wa.me/254769895701?text=Hi%20Voltagemtaani,%20I%20need%20an%20electrician%20to%20come%20to%20my%20location." target="_blank" class="bg-emerald-600 hover:bg-emerald-700 text-white text-center font-bold py-3 rounded-lg flex items-center justify-center gap-2 shadow-md">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Send WhatsApp Message
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="relative bg-gradient-to-br from-navy-950 to-navy-900 text-white overflow-hidden py-16 lg:py-24">
+            <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#f59e0b_1px,transparent_1px)] [background-size:16px_16px]"></div>
+            <div class="container mx-auto max-w-7xl px-4 relative grid md:grid-cols-12 gap-12 items-center">
+                
+                <div class="md:col-span-7 flex flex-col items-start text-left">
+                    <div class="inline-flex items-center gap-2 bg-navy-800 border border-amber-500/30 px-4 py-1.5 rounded-full text-amber-400 text-xs sm:text-sm font-bold mb-6 uppercase tracking-wider">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
+                        Your Trusted Plugs. Mtaani My Motto.
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white mb-6 leading-tight">
+                        Professional <span class="text-amber-500">Electrician on Wheels</span> Dispatched to You
+                    </h1>
+                    <p class="text-base sm:text-lg text-slate-300 max-w-xl mb-8 leading-relaxed">
+                        Don't let faulty wiring or power dropouts slow you down. Led by a certified technician, we bring modern installations, safe fault diagnosis, and renewable solar energy setups directly to your home or shop.
+                    </p>
+                    <div class="w-full sm:w-auto flex flex-col sm:flex-row gap-4">
+                        <a href="#booking" class="bg-amber-500 hover:bg-amber-600 text-navy-950 font-bold px-8 py-4 rounded-xl shadow-lg hover:shadow-amber-500/20 text-center transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-file-invoice"></i> Book Job Protocol
+                        </a>
+                        <a href="https://wa.me/254769895701?text=Hi%20Voltagemtaani,%20I'm%20requesting%20an%20electrician%20on%20wheels.%20My%20Location:%20____%20and%20My%20Issue:%20____" target="_blank" class="bg-slate-800 hover:bg-slate-700 border border-slate-700 font-semibold px-8 py-4 rounded-xl text-center transition flex items-center justify-center gap-2 text-white">
+                            <i class="fa-brands fa-whatsapp text-emerald-400 text-lg"></i> Link to WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <div class="md:col-span-5 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-navy-800/40 backdrop-blur p-6 rounded-2xl border border-navy-800/60">
+                        <div class="text-amber-500 text-3xl mb-3"><i class="fa-solid fa-house-chimney-lightning"></i></div>
+                        <h3 class="text-base font-bold mb-1 text-white">Domestic Wiring</h3>
+                        <p class="text-xs text-slate-300">Safe compliance residential layout wiring, conduit setups, breaker panels, and fixture links.</p>
+                    </div>
+                    <div class="bg-navy-800/40 backdrop-blur p-6 rounded-2xl border border-navy-800/60">
+                        <div class="text-amber-500 text-3xl mb-3"><i class="fa-solid fa-solar-panel"></i></div>
+                        <h3 class="text-base font-bold mb-1 text-white">Solar Operations</h3>
+                        <p class="text-xs text-slate-300">Renewable power array assembly, battery-swapping system support, and inverter pairing.</p>
+                    </div>
+                    <div class="bg-navy-800/40 backdrop-blur p-6 rounded-2xl border border-navy-800/60">
+                        <div class="text-amber-500 text-3xl mb-3"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+                        <h3 class="text-base font-bold mb-1 text-white">Fault Diagnosis</h3>
+                        <p class="text-xs text-slate-300">Fast tracking short circuits, constant power tripping, and burnt internal lines instantly.</p>
+                    </div>
+                    <div class="bg-navy-800/40 backdrop-blur p-6 rounded-2xl border border-navy-800/60">
+                        <div class="text-amber-500 text-3xl mb-3"><i class="fa-solid fa-certificate"></i></div>
+                        <h3 class="text-base font-bold mb-1 text-white">Standard Certified</h3>
+                        <p class="text-xs text-slate-300">Adhering completely to Kenyan Electrical Safety and Energy regulatory standards.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="services" class="py-20 bg-white">
+            <div class="container mx-auto max-w-7xl px-4 text-center">
+                <span class="text-amber-600 font-extrabold uppercase tracking-widest text-sm block mb-2">Technical Capabilities</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-navy-900 mb-4">What Voltagemtaani Does for You</h2>
+                <div class="w-16 h-1 bg-amber-500 mx-auto mb-12"></div>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-gray-50 border border-gray-100 p-8 rounded-2xl shadow-sm hover:shadow-md transition text-left">
+                        <div class="w-12 h-12 bg-navy-900 text-amber-500 rounded-xl flex items-center justify-center text-xl mb-6 shadow-sm">
+                            <i class="fa-solid fa-plug"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-navy-900 mb-3">Residential Installations</h3>
+                        <p class="text-slate-600 mb-4 leading-relaxed text-sm">
+                            Complete custom wiring and fixtures for newly built residential projects. Standard-compliant connections for switches, sockets, and heavy domestic components.
+                        </p>
+                        <a href="#booking" class="text-navy-900 font-bold inline-flex items-center gap-2 hover:text-amber-600 transition text-sm">Book This Work <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+
+                    <div class="bg-gray-50 border border-gray-100 p-8 rounded-2xl shadow-sm hover:shadow-md transition text-left">
+                        <div class="w-12 h-12 bg-navy-900 text-amber-500 rounded-xl flex items-center justify-center text-xl mb-6 shadow-sm">
+                            <i class="fa-solid fa-charging-station"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-navy-900 mb-3">Solar Systems & Battery Management</h3>
+                        <p class="text-slate-600 mb-4 leading-relaxed text-sm">
+                            Expert solar system setups to minimize grid dependency. Experienced in configuring clean energy backups, industrial-grade battery swaps, and clean commercial LED integrations.
+                        </p>
+                        <a href="#booking" class="text-navy-900 font-bold inline-flex items-center gap-2 hover:text-amber-600 transition text-sm">Book This Work <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+
+                    <div class="bg-gray-50 border border-gray-100 p-8 rounded-2xl shadow-sm hover:shadow-md transition text-left">
+                        <div class="w-12 h-12 bg-navy-900 text-amber-500 rounded-xl flex items-center justify-center text-xl mb-6 shadow-sm">
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-navy-900 mb-3">Emergency Breakdown Isolation</h3>
+                        <p class="text-slate-600 mb-4 leading-relaxed text-sm">
+                            Troubleshooting unexpected circuit breaks, diagnosing tripping switches, and safely executing emergency hazard containment directly on your site.
+                        </p>
+                        <a href="tel:+254769895701" class="text-amber-600 font-bold inline-flex items-center gap-2 hover:text-amber-700 transition text-sm">Emergency Callout <i class="fa-solid fa-phone"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="credentials" class="py-20 bg-gray-50 border-t border-b border-gray-100">
+            <div class="container mx-auto max-w-7xl px-4">
+                <div class="text-center mb-12">
+                    <span class="text-amber-600 font-extrabold uppercase tracking-widest text-sm block mb-2">Verified Track Record</span>
+                    <h2 class="text-3xl font-bold text-navy-900">Why You Can Trust Voltagemtaani</h2>
+                    <p class="text-slate-500 text-sm
